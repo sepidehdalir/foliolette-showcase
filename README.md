@@ -6,7 +6,7 @@
 
 Choose photo dimensions in centimetres or inches, arrange an A4 or Letter sheet, and export a printable PDF. Built for albums, journals, memory boxes and everyday projects where physical size matters.
 
-**Released October 15, 2026 · Version 1.0.** [Download Foliolette on the App Store](https://apps.apple.com/us/app/foliolette-print-to-size/id6816755162). Public US availability was verified against Apple’s catalog. Physical print measurements remain setup-dependent and are not claimed as verified.
+**Available on the App Store · Version 1.0.2.** [Download Foliolette on the App Store](https://apps.apple.com/us/app/foliolette-print-to-size/id6816755162). Public US availability was verified against Apple’s catalog. Physical print measurements remain setup-dependent and are not claimed as verified.
 
 ## The product
 
@@ -16,8 +16,8 @@ Many photo projects need several small prints on one page, sometimes at differen
 - Preview A4 or Letter with adjustable margins and spacing.
 - Export full-quality PDF or use system printing.
 - Recover a local draft and reuse photo-free layout templates.
-- Free: four uniformly sized photos, PDF export and printing.
-- Lifetime Pro: mixed sizes, up to 24 photos when they fit, and saved layouts. One nonconsumable purchase; no subscription.
+- Free: up to four photos of the same size; preview, PDF and print include a watermark.
+- Lifetime Pro: clean preview, PDF and printing, mixed sizes, up to 24 photos when they fit, and saved layouts. One nonconsumable purchase; no subscription.
 
 Printer settings can change physical dimensions. Print at 100% / Actual Size and check a sample with a ruler. No passport-compliance or packing-optimality claim.
 
@@ -43,6 +43,6 @@ Validation includes layout boundaries, crop geometry and visible pixels, PDF pag
 
 Photos stay on the iPhone except when the user shares or prints. No accounts, ads, tracking SDKs or remote analytics. Apple handles purchases; bounded diagnostic event counts stay local. [Privacy](privacy.html) · [Support](support.html).
 
-The project spans product scope and competitor positioning, native UX, implementation, StoreKit tests, branding, ASO and release preparation. Demand and conversion remain unvalidated. Commercial source stays in a private repository; this repository contains public presentation assets only.
+The project spans product scope and competitor positioning, native UX, implementation, StoreKit tests, branding, ASO and release preparation. Commercial source stays in a private repository; this repository contains public presentation assets only.
 
 © 2026 Sepideh Javanbakht Dalir. All rights reserved. [arvinify.com](https://www.arvinify.com) · [hello@arvinify.com](mailto:hello@arvinify.com)
